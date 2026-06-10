@@ -1,0 +1,37 @@
+Move List
+
+                = Start
+
+** Basic Attacks:
+
+- Combo 1              = a
+- Combo 2              = b
+
+** Techniques:
+
+- Counter              = x
+- Power Charge         = y  (Hold)
+- Dimension + Grab     = z  (Invincible) (Unguardable)
+
+** Specials:
+
+- Stand Special        = c
+- Side Special         = Forward + c
+- Down Special         = Down + c
+
+** Air Attacks:
+
+- Air Attacks          = a, b, c
+- Air Special          = Down + c
+
+** Supers:
+
+- Super 1              = Down + Forward + a    | Power = 1000
+- Super 2              = Down + Forward + b    | Power = 2000
+- Super 3              = Down + Forward + c    | Power = 3000
+
+** Team Mode (Uno Tag Only):
+
+- Change Character     = a+b                   | Power = 500
+- Call Helper          = b+c                   | Power = 500
+- Hyper Dual           = Down + Forward + a+b | Power = 3000

@@ -1,0 +1,37 @@
+Lista de Movimentos
+
+               = Start
+
+** Ataques Básicos:
+
+- Combo 1              = a
+- Combo 2              = b
+
+** Técnicas:
+
+- Contra-ataque        = x
+- Carregar Poder       = y  (Segurar)
+- Dimensão + Agarrão   = z  (Invencível) (Inbloqueável)
+
+** Especiais:
+
+- Especial Parado      = c
+- Especial Lateral     = Frente + c
+- Especial para Baixo  = Baixo + c
+
+** Ataques Aéreos:
+
+- Ataques no Ar        = a, b, c
+- Especial Aéreo       = Baixo + c
+
+** Supers:
+
+- Super 1              = Baixo + Frente + a   | Poder = 1000
+- Super 2              = Baixo + Frente + b   | Poder = 2000
+- Super 3              = Baixo + Frente + c   | Poder = 3000
+
+** Modo Equipe (Uno Tag):
+
+- Trocar Personagem    = a+b                  | Poder = 500
+- Chamar Ajudante      = b+c                  | Poder = 500
+- Hyper Dual           = Baixo + Frente + a+b| Poder = 3000
